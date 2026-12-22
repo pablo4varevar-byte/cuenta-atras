@@ -1,0 +1,21 @@
+CUENTA ATRÁS — 14 DE AGOSTO DE 2027
+
+1. Descomprime el ZIP.
+2. En GitHub, crea un repositorio público (por ejemplo, cuenta-atras).
+3. Sube todos los archivos y la carpeta icons a la raíz del repositorio.
+4. Abre Settings > Pages, en Source selecciona Deploy from a branch.
+5. Escoge main y / (root); pulsa Save. Espera al despliegue.
+6. Abre el enlace que GitHub Pages muestra en Settings > Pages en el móvil.
+7. Android: Chrome > menú > Instalar aplicación (o Añadir a pantalla de inicio).
+8. iPhone: Safari > Compartir > Añadir a pantalla de inicio; si ves la opción
+   Abrir como app web, actívala.
+
+Tras una carga online correcta y la instalación del service worker, el contador
+puede funcionar sin conexión. El contador apunta a las 00:00 del 14/08/2027
+en la zona horaria de Madrid y usa el reloj del dispositivo.
+
+Pruebas locales:
+  python -m http.server 8000
+  abrir http://localhost:8000
+
+No se necesita Node.js, npm ni un servidor de aplicaciones.
