@@ -11,6 +11,26 @@
   <link rel="icon" href="./icons/icon-192.png">
   <link rel="apple-touch-icon" href="./icons/icon-192.png">
   <title>14 de agosto de 2027</title>
+  body::before {
+    content: "";
+    position: fixed;
+    inset: -10px;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.50),
+            rgba(0, 0, 0, 0.50)
+        ),
+        url("./foto.webp") 55% center / cover no-repeat;
+
+    filter: grayscale(100%) blur(3px);
+    z-index: 0;
+    pointer-events: none;
+}
+
+main {
+    position: relative;
+    z-index: 1;
+}
   <style>
     :root { color-scheme: dark; font-family: system-ui, -apple-system, sans-serif; background: #101827; color: #f7f9ff; }
     * { box-sizing: border-box; }
